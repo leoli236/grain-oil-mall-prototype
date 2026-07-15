@@ -1,0 +1,1 @@
+import{y as d,z as e,A as r}from"./index-VdFE2So_.js";import{d as o}from"./useCatalogStore-DBBvJJiJ.js";const i=d("user",{state:()=>({profile:r("profile",{name:"王秀兰",phone:"13803150001"}),address:r("address",o)}),actions:{setAddress(s){this.address={...s},e("address",this.address)},setProfile(s){this.profile={...s},e("profile",this.profile)}}});export{i as u};

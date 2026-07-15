@@ -1,0 +1,1 @@
+"use strict";const s=require("../common/vendor.js"),e=require("../data/db.js"),r=s.defineStore("user",{state:()=>({address:e.db.getAddress(),user:e.db.getUser()}),actions:{saveAddress(s){this.address={...s},e.db.setAddress(this.address)},setUser(s){this.user=s,e.db.setUser(s)}}});exports.useUserStore=r;

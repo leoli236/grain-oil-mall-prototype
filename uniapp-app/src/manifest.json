@@ -1,0 +1,26 @@
+{
+  "name": "街坊粮油",
+  "appid": "YOUR_APPID_HERE",
+  "description": "县城粮油门市店微信小程序",
+  "versionName": "0.1.0",
+  "versionCode": "1",
+  "transformPx": false,
+  "app-plus": {
+    "usingComponents": true
+  },
+  "mp-weixin": {
+    "appid": "YOUR_APPID_HERE",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "minified": true
+    },
+    "usingComponents": true,
+    "lazyCodeLoading": "requiredComponents"
+  },
+  "h5": {
+    "router": {
+      "mode": "hash"
+    }
+  }
+}

@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const e=require("./common/vendor.js"),t=require("./store/index.js");Math;const o={onLaunch(){},onShow(){},onHide(){}};function n(){const n=e.createSSRApp(o);return n.use(e.createPinia()),t.initStores(),{app:n}}n().app.mount("#app"),exports.createApp=n;

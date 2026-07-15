@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "街坊粮油",
+  "usingComponents": {
+    "product-card": "../../components/ProductCard"
+  }
+}

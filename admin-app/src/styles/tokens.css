@@ -1,0 +1,212 @@
+/* ==========================================================================
+   粮油门市店 · 商家端后台管理系统
+   Design Tokens (CSS Variables) — Soft Nordic 温暖系
+   --------------------------------------------------------------------------
+   视觉定调：实在、温暖、可信赖，像"街坊老李家的店"。
+   配色沿用定稿：奶油米底 / 麦穗暖橙 / 鼠尾草绿 / 暖棕文字。
+   适用人群：县城粮油店父母（50+），手机竖屏为主。
+   设计优先级：看得清 > 点得准 > 精致美观。
+   前端用法：在入口处 import 本文件，组件里直接 var(--xxx)。
+   ========================================================================== */
+
+:root {
+  /* ===================== 颜色 · 背景 ===================== */
+  --color-bg: #F8F3EC;          /* 页面背景：奶油米 */
+  --color-surface: #FFFFFF;     /* 卡片/弹层背景：纯白 */
+  --color-surface-soft: #FBF8F3;/* 次级卡片/区块背景：米白 */
+  --color-surface-sunken: #F1EADF;/* 输入框/凹陷区背景 */
+
+  /* ===================== 颜色 · 主色（麦穗暖橙） ===================== */
+  --color-primary: #F4A261;     /* 主强调色：主按钮、高亮、选中 */
+  --color-primary-hover: #E8924A;/* 悬停态 */
+  --color-primary-active: #DD8540;/* 按压态 */
+  --color-primary-soft: #FCEBD8;/* 浅橙底：浅色强调块/选中背景 */
+  --color-primary-text: #FFFFFF;/* 主色上的反白文字 */
+
+  /* ===================== 颜色 · 辅助色（鼠尾草绿） ===================== */
+  --color-accent: #B8C8A8;      /* 农产品标签绿：标签、点缀 */
+  --color-accent-hover: #A8BB97;
+  --color-accent-soft: #E8F0E0;/* 浅绿底：在售/成功浅色块 */
+
+  /* ===================== 颜色 · 文字（暖棕，非纯黑） ===================== */
+  --color-text: #2A1F14;        /* 主文字：暖棕 */
+  --color-text-secondary: #6B5D4F;/* 次要文字：说明、副标题 */
+  --color-text-tertiary: #9C8E7E;/* 更弱文字：占位符 placeholder */
+  --color-text-inverse: #FFFFFF;/* 反白文字：深色块上的文字 */
+
+  /* ===================== 颜色 · 分割线 / 边框 ===================== */
+  --color-border: #E5DCCF;      /* 常规边框、分割线 */
+  --color-border-strong: #D6C9B6;/* 强边框：重点分割 */
+  --color-divider: #EFE7DA;     /* 浅分割线：列表项间隔 */
+
+  /* ===================== 颜色 · 禁用态 ===================== */
+  --color-disabled-bg: #ECE5D9; /* 禁用按钮/输入框背景 */
+  --color-disabled-text: #B3A896;/* 禁用文字 */
+
+  /* ===================== 颜色 · 语义色 ===================== */
+  --color-success: #5C9C5C;     /* 成功 / 在售：清晰绿（比品牌绿更饱和，便于识别） */
+  --color-success-soft: #E3F0E0;/* 成功浅底 */
+  --color-warning: #E08E1E;     /* 警告 / 低库存：琥珀橙 */
+  --color-warning-soft: #FBEFD9;/* 警告浅底 */
+  --color-danger: #D64541;      /* 危险 / 缺货预警：温暖红 */
+  --color-danger-soft: #FBE5E4;/* 危险浅底 */
+  --color-info: #7E94A6;        /* 信息：柔和冷灰蓝（极少用，仅信息提示徽标） */
+  --color-info-soft: #E7EDF1;   /* 信息浅底 */
+
+  /* ===================== 颜色 · 品类色块（中文单字圆形图标） ===================== */
+  --cat-rice: #F4A261;   /* 米 */
+  --cat-flour: #E6B574;  /* 面（面粉/挂面） */
+  --cat-oil: #D98C45;    /* 油 */
+  --cat-grain: #B8C8A8;  /* 粮（杂粮/谷物） */
+  --cat-sauce: #C99A5B;  /* 调（调料） */
+  --cat-noodle: #EB9B6E; /* 条（粉条/米线等条装） */
+
+  /* ===================== 字号阶梯（中老年友好，偏大） ===================== */
+  --font-size-xs: 12px;    /* 极小：角标数字、版权 */
+  --font-size-sm: 14px;    /* 小：辅助说明、表头 */
+  --font-size-body: 16px;  /* 正文基准：列表文字、正文（不小于16） */
+  --font-size-body-lg: 18px;/* 较大正文：强调文本、输入内容 */
+  --font-size-title: 20px; /* 页面标题：顶部栏标题 */
+  --font-size-title-lg: 22px;/* 大标题：区块大标题 */
+  --font-size-price: 24px; /* 价格 / 关键数字 */
+  --font-size-price-lg: 28px;/* 大价格 / 醒目数字 */
+  --font-size-stat: 32px;  /* 统计大数字：数据看板核心指标 */
+
+  /* ===================== 字重 ===================== */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* ===================== 行高 ===================== */
+  --line-height-tight: 1.2;  /* 大数字、标题 */
+  --line-height-normal: 1.5; /* 正文 */
+  --line-height-relaxed: 1.6;/* 多行说明 */
+
+  /* ===================== 间距（4/8 基准） ===================== */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 32px;
+  --space-8: 40px;
+  --space-9: 48px;
+
+  /* ===================== 圆角 ===================== */
+  --radius-sm: 8px;    /* 小元素：Chip、徽标 */
+  --radius-md: 12px;   /* 中元素：输入框、小卡片 */
+  --radius-card: 16px; /* 卡片圆角（定稿值） */
+  --radius-lg: 20px;   /* 大卡片、弹层 */
+  --radius-pill: 999px;/* 胶囊：按钮、Chip */
+  --radius-circle: 50%;/* 圆形：图标、头像 */
+
+  /* ===================== 阴影 ===================== */
+  --shadow-sm: 0 2px 8px rgba(42, 31, 20, 0.06);              /* 轻阴影：小元素 */
+  --shadow-card: 0 4px 16px rgba(184, 200, 168, 0.25);        /* 卡片阴影：柔和鼠尾草绿系 */
+  --shadow-card-hover: 0 6px 20px rgba(184, 200, 168, 0.35);  /* 卡片悬停/按压 */
+  --shadow-float: 0 8px 24px rgba(42, 31, 20, 0.12);          /* 浮层：底部 Tab Bar、弹窗 */
+
+  /* ===================== 边框 ===================== */
+  --border-width: 1px;
+  --border-width-thick: 2px;
+
+  /* ===================== 按钮尺寸（防误触，高度≥48） ===================== */
+  --btn-height: 48px;        /* 标准按钮最小高度 */
+  --btn-height-lg: 56px;     /* 大按钮：提交/主要操作 */
+  --btn-height-sm: 44px;     /* 小按钮：次要/行内 */
+  --btn-font-size: 17px;     /* 按钮字号 */
+  --btn-radius: 12px;        /* 按钮圆角 */
+  --btn-radius-pill: 999px;  /* 胶囊按钮圆角 */
+  --btn-padding-x: 20px;     /* 按钮左右内边距 */
+
+  /* ===================== 布局结构尺寸 ===================== */
+  --navbar-height: 52px;     /* 顶部导航栏高度 */
+  --tabbar-height: 60px;     /* 底部 Tab Bar 高度 */
+  --content-max-width: 430px;/* 内容最大宽度（移动竖屏） */
+  --screen-padding: 16px;    /* 页面左右内边距 */
+}
+
+/* ==========================================================================
+   基础 Reset + Body 默认样式
+   ========================================================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-normal);
+  /* 系统中文字体栈，优先调用本机已装字体，渲染快、字形熟悉 */
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",
+    "Heiti SC", "WenQuanYi Micro Hei", "Source Han Sans SC", "Noto Sans CJK SC",
+    system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* 去除移动端点击高亮，改为用按压态显式反馈 */
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* ==========================================================================
+   兼容别名层：为组件/store 中使用的另一套命名提供映射，保证前端拿来即用
+   ========================================================================== */
+:root {
+  /* 背景 / 表面 */
+  --color-bg-card: var(--color-surface);
+  --color-bg-soft: var(--color-surface-soft);
+  --color-bg-sunken: var(--color-surface-sunken);
+
+  /* 主色别名 */
+  --color-primary-dark: var(--color-primary-active);
+  --color-primary-bg: var(--color-primary-soft);
+
+  /* 辅助色别名 */
+  --color-secondary: var(--color-accent);
+  --color-secondary-bg: var(--color-accent-soft);
+
+  /* 文字别名 */
+  --color-text-muted: var(--color-text-tertiary);
+
+  /* 语义色 *-bg 别名（组件/store 使用 -bg 后缀） */
+  --color-success-bg: var(--color-success-soft);
+  --color-warning-bg: var(--color-warning-soft);
+  --color-danger-bg: var(--color-danger-soft);
+  --color-info-bg: var(--color-info-soft);
+
+  /* 字号别名 */
+  --font-size-md: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 22px;
+
+  /* 结构尺寸别名 */
+  --nav-height: var(--navbar-height);
+  --input-height: 48px;
+
+  /* 阴影别名 */
+  --shadow-btn: 0 4px 12px rgba(244, 162, 97, 0.35);
+
+  /* 层级 z-index */
+  --z-nav: 100;
+  --z-modal: 1000;
+}

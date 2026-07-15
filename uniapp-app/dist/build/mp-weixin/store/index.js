@@ -1,0 +1,1 @@
+"use strict";const e=require("../common/vendor.js"),r=require("../data/db.js"),t=require("./catalog.js"),o=require("./cart.js"),s=require("./order.js"),u=require("./user.js");exports.initStores=function(){r.db.ensureSeed(),t.useCatalogStore(),o.useCartStore(),s.useOrderStore(),u.useUserStore()},exports.toast=function(r,t="none"){e.index.showToast({title:r,icon:t,duration:1500})};
